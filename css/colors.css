@@ -1,0 +1,21 @@
+:root,
+[data-theme="light"] {
+    --mainColor: rgb(0, 112, 192);
+    --headerColor: rgb(0, 0, 0);
+    --textColor: rgb(105, 105, 105);
+    --backgroundColor: rgb(255, 255, 255);
+    --detailsHoverColor: rgb(240, 240, 240);
+    --burgerMenuColor: rgb(243, 243, 243);
+    --topScrollButtonColor: rgb(0, 112, 192);
+}
+
+[data-theme="dark"] {
+    --mainColor: rgb(0, 112, 192);
+    --headerColor: rgb(255, 255, 255);
+    --textColor: rgb(166, 166, 166);
+    --blockColor: rgb(46, 50, 80);
+    --backgroundColor: rgb(21, 23, 41);
+    --detailsHoverColor: rgb(0, 112, 192);
+    --burgerMenuColor: rgb(46, 50, 80);
+    --topScrollButtonColor: rgb(46, 50, 80);
+}

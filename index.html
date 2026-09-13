@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BallGuard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/colors.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <div class="header__logo">
+                <img class="logo" src="image/logo.png" alt="logo">
+            </div>
+
+            <div class="header__text">
+                <a href="#start">BallGuard</a>
+            </div>
+
+            <div class="header__menu">
+                <div class="header__menu__element">
+                    <a href="#about">О нас</a>
+                </div>
+
+                <div class="header__menu__element">
+                    <a href="#faq">ЧЗВ</a> 
+                </div>
+
+                <div class="header__menu__element">
+                    <a href="#help">Помощь</a>
+                </div>
+            </div>
+
+            <div class="header__burger" id="header__burger">
+                <img class="burger" src="image/burger.png" alt="burger">
+            </div>
+
+            <div class="header__theme-switch">
+                <button id="header__theme-switch-button"><img id="header__theme-switch-image" width="60px" src="image/moon.png" alt=""></button>
+            </div>
+        </div>
+
+        <div class="header__phone__menu" id="header__phone__menu">
+            <div class="header__phone__menu__element">
+                <a href="#about">О проекте</a>
+            </div>
+
+            <div class="header__phone__menu__element">
+                <a href="#faq">ЧЗВ</a>
+            </div>
+
+            <div class="header__phone__menu__element">
+                <a href="#help__image">Помощь</a>
+            </div>
+        </div>
+
+        <div id="start" class="start">
+            <div class="start__info">
+                <div class="start__info__header">
+                    <span class="highlight">BallGuard</span> - Ваш мяч в безопасности.
+                </div>
+
+                <div class="start__info__description">
+                    Представьте - Вы приходите поиграть в настольный футбол на перемене, а мяча нет! Ищете под столами, смотрите по всем углам - нигде... Именно наш проект решит эту проблему!
+                </div>
+            </div>
+        </div>
+
+        <div id="about" class="about">
+            <div class="about__image">
+                <img class="about__logo" src="image/logo.png" alt="logo">
+            </div>
+
+            <div class="about__info">
+                <div class="about__info__header">
+                    Что это?
+                </div>
+
+                <div class="about__info__description">
+                    Это не просто электронное устройство - это удобная и понятная система хранения мяча.
+                    Пользователь может быстро получить мяч для игры, нажав пару кнопок. Выдача мяча на время,
+                    по истечению которого устройство включает сигнализацию. Производится фиксация лица человека,
+                    взявшего мяч 
+                </div>
+            </div>
+        </div>
+
+        <div id="faq" class="faq">
+            <div class="faq__header">
+                Часто Задаваемые Вопросы
+            </div>
+
+            <div class="faq__description">
+                Найдите ответ на возникший у Вас вопрос!
+            </div>
+
+            <details>
+                <summary>
+                    Для чего необходимо устройство и какие практические цели оно носит?
+                </summary>
+                <p class="answer">Главная цель нашего продукта — сохранить мяч от потери или кражи. Кроме того, устройство помогает организовать игровой процесс и обеспечивает возможность дистанционного управления</p>
+            </details>
+
+            <details>
+                <summary>
+                    Как осуществляется игровой сеанс?
+                </summary>
+                <p class="answer">Чтобы начать, в меню устройства необходимо выбрать пункт START, затем выбрать время сеанса, а после нажать на кнопку. Приятной игры!</p>
+            </details>
+
+            <details>
+                <summary>
+                    Что делать, если возникли проблемы с использованием устройства, или устройство повредилось/вышло из строя?
+                </summary>
+                <p class="answer">Если вдруг у Вас возникла проблема во время пользования устройством, в меню перейдите в пункт HELP, после нажмите кнопку. Устройство отправит сообщение техподдержке. Либо вы можете самостоятельно написать сообщение через нашего <a href="#help">Telegram бота</a></p>
+            </details>
+        </div>
+
+        <div id="help" class="help">
+            <div class="help__image" id="help__image">
+                <img class="phone__image" id="phone__image" alt="phone">
+            </div>
+
+            <div class="help__info">
+                <div class="help__header">
+                    Мы в <span class="telegram__highlight">Telegram</span>
+                </div>
+
+                <div class="help__description">
+                    Если у Вас остались вопросы - Вы можете связаться с поддержкой в нашем Telegram боте. 
+                    Также с помощью него администрация может управлять устройством дистанционно
+                </div>
+
+                <div class="help__button">
+                    <a href="https://t.me/BallGuard_bot/">
+                        <button class="telegram__button">Перейти</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer__sponsors">
+                <div class="ballguard footer__sponsors__element">
+                    <img class="logo" src="image/logo.png" alt="logo">
+                    
+                    <div class="ballguard__text">
+                        BallGuard
+                    </div>
+                </div>
+
+                <div class="isphera footer__sponsors__element">
+                    <img width="210px" src="image/isphera-logo.png" alt="isphera-logo">
+                </div>
+
+                <div class="infotech footer__sponsors__element">
+                    <img width="210px" src="image/infotech-logo.png" alt="infotech-logo">
+                </div>
+
+                <div class="infoprom footer__sponsors__element">
+                    <img width="210px" src="image/infoprom-logo.png" alt="infoprom-logo">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-scroll" id="top-scroll">
+        <button id="top-scroll-button" class="top-scroll-button">
+            <img width="70px"  src="image/arrow.png" alt="наверх" class="top-scroll-icon">
+        </button>
+    </div>
+
+
+
+    <script src="js/app.js"></script>
+</body>
+</html>
